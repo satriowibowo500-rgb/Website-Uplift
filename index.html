@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uplift | Professional Post-Production Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .service-card:hover .service-icon {
+            transform: translateY(-5px);
+            background-color: #1e293b;
+            color: white;
+        }
+
+        .workflow-step::after {
+            content: '';
+            position: absolute;
+            top: 2rem;
+            right: -50%;
+            width: 100%;
+            border-top: 2px dashed #e2e8f0;
+            z-index: -1;
+        }
+
+        .team-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .team-card:hover {
+            transform: scale(1.02);
+        }
+
+        @media (max-width: 768px) {
+            .workflow-step::after { display: none; }
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-slate-900 rounded-xl flex items-center justify-center">
+                        <i class="fas fa-vector-square text-white"></i>
+                    </div>
+                    <span class="text-2xl font-extrabold tracking-tighter text-slate-900">UPLIFT</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-10 text-sm font-semibold uppercase tracking-widest">
+                    <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                    <a href="#workflow" class="hover:text-blue-600 transition">Our Workflow</a>
+                    <a href="#team" class="hover:text-blue-600 transition">Our Team</a>
+                    <a href="#quote" class="bg-slate-900 text-white px-6 py-3 rounded-full hover:bg-slate-800 transition">Get a Quote</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative py-24 px-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+            <div class="flex-1 text-center md:text-left">
+                <span class="inline-block py-1 px-3 rounded-full bg-blue-50 text-blue-600 text-xs font-bold uppercase tracking-widest mb-6">Premium Image Post-Production</span>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 leading-tight mb-8">
+                    Elevating Your <span class="text-blue-600">Visual Assets</span> to Perfection.
+                </h1>
+                <p class="text-lg text-slate-500 mb-10 max-w-xl leading-relaxed">
+                    Uplift is a high-end image editing studio providing manual, pixel-perfect post-production services for global brands, photographers, and e-commerce leaders.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <a href="#quote" class="bg-slate-900 text-white px-10 py-5 rounded-2xl font-bold hover:bg-slate-800 transition shadow-xl shadow-slate-200">Start Project</a>
+                    <a href="#services" class="bg-white border border-slate-200 px-10 py-5 rounded-2xl font-bold hover:bg-slate-50 transition">Explore Services</a>
+                </div>
+            </div>
+            <div class="flex-1 relative">
+                <div class="bg-slate-100 rounded-[3rem] p-4 rotate-2">
+                    <img src="https://images.unsplash.com/photo-1542744094-24638eff58bb?auto=format&fit=crop&q=80&w=1000" alt="Professional Studio" class="rounded-[2.5rem] shadow-2xl -rotate-2 hover:rotate-0 transition-transform duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <div class="bg-slate-900 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <p class="text-4xl font-bold text-white mb-2">5M+</p>
+                <p class="text-slate-400 text-sm uppercase tracking-widest">Images Processed</p>
+            </div>
+            <div>
+                <p class="text-4xl font-bold text-white mb-2">24h</p>
+                <p class="text-slate-400 text-sm uppercase tracking-widest">Turnaround Time</p>
+            </div>
+            <div>
+                <p class="text-4xl font-bold text-white mb-2">500+</p>
+                <p class="text-slate-400 text-sm uppercase tracking-widest">Global Clients</p>
+            </div>
+            <div>
+                <p class="text-4xl font-bold text-white mb-2">100%</p>
+                <p class="text-slate-400 text-sm uppercase tracking-widest">Manual Quality</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-4xl font-extrabold mb-6">Our Core Services</h2>
+                <p class="text-slate-500 text-lg">We specialize in manual photo editing techniques that ensure the highest precision for high-volume and high-end projects.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Clipping Path -->
+                <div class="service-card bg-white p-10 rounded-3xl border border-slate-100 shadow-sm transition hover:shadow-xl">
+                    <div class="service-icon w-14 h-14 bg-slate-100 text-slate-900 rounded-2xl flex items-center justify-center mb-8 text-2xl transition-all duration-300">
+                        <i class="fas fa-bezier-curve"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Manual Clipping Path</h3>
+                    <p class="text-slate-500 leading-relaxed mb-6">Every path is hand-drawn using the Photoshop Pen Tool. We guarantee clean edges for any complex object, from fashion to machinery.</p>
+                    <ul class="text-sm space-y-2 text-slate-600 mb-8">
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> Multi-path Selection</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> Transparent Backgrounds</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> Compound Paths</li>
+                    </ul>
+                </div>
+
+                <!-- Ghost Mannequin -->
+                <div class="service-card bg-white p-10 rounded-3xl border border-slate-100 shadow-sm transition hover:shadow-xl">
+                    <div class="service-icon w-14 h-14 bg-slate-100 text-slate-900 rounded-2xl flex items-center justify-center mb-8 text-2xl transition-all duration-300">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Ghost Mannequin</h3>
+                    <p class="text-slate-500 leading-relaxed mb-6">Perfect for apparel brands. We combine multiple shots to create a 3D "hollow man" effect that showcases the inner details of your clothing.</p>
+                    <ul class="text-sm space-y-2 text-slate-600 mb-8">
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> Neck Joint Manipulation</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> Wrinkle Removal</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> Symmetric Alignment</li>
+                    </ul>
+                </div>
+
+                <!-- Color Correction -->
+                <div class="service-card bg-white p-10 rounded-3xl border border-slate-100 shadow-sm transition hover:shadow-xl">
+                    <div class="service-icon w-14 h-14 bg-slate-100 text-slate-900 rounded-2xl flex items-center justify-center mb-8 text-2xl transition-all duration-300">
+                        <i class="fas fa-adjust"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Color Correction</h3>
+                    <p class="text-slate-500 leading-relaxed mb-6">Ensuring color accuracy across your entire product line. We match digital images to physical samples for true-to-life consistency.</p>
+                    <ul class="text-sm space-y-2 text-slate-600 mb-8">
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> Recolor & Variant Creation</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> Skin Tone Balancing</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> Shadow Enhancement</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section id="workflow" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-extrabold mb-4">How We Work</h2>
+                <p class="text-slate-500">A seamless process designed for efficiency and quality.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-center">
+                <div class="workflow-step relative">
+                    <div class="w-16 h-16 bg-slate-900 text-white rounded-full flex items-center justify-center mx-auto mb-6 text-xl font-bold">1</div>
+                    <h4 class="font-bold mb-2">Upload Files</h4>
+                    <p class="text-sm text-slate-500">Send us your raw or high-res images via our portal or FTP.</p>
+                </div>
+                <div class="workflow-step relative">
+                    <div class="w-16 h-16 bg-slate-900 text-white rounded-full flex items-center justify-center mx-auto mb-6 text-xl font-bold">2</div>
+                    <h4 class="font-bold mb-2">Quality Edit</h4>
+                    <p class="text-sm text-slate-500">Our senior editors manually process each image to your spec.</p>
+                </div>
+                <div class="workflow-step relative">
+                    <div class="w-16 h-16 bg-slate-900 text-white rounded-full flex items-center justify-center mx-auto mb-6 text-xl font-bold">3</div>
+                    <h4 class="font-bold mb-2">QC Review</h4>
+                    <p class="text-sm text-slate-500">A dedicated supervisor checks every pixel for consistency.</p>
+                </div>
+                <div class="workflow-step relative">
+                    <div class="w-16 h-16 bg-slate-900 text-white rounded-full flex items-center justify-center mx-auto mb-6 text-xl font-bold">4</div>
+                    <h4 class="font-bold mb-2">Fast Delivery</h4>
+                    <p class="text-sm text-slate-500">Receive your ready-to-use assets within the agreed deadline.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team & Activity Section -->
+    <section id="team" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+                <div class="max-w-2xl">
+                    <h2 class="text-4xl font-extrabold mb-6">Behind the Lens: Our Studio in Action</h2>
+                    <p class="text-slate-500 text-lg">Meet the skilled hands behind your images. Our studio is home to over 50 expert editors working 24/7 to ensure your deadlines are met with absolute precision.</p>
+                </div>
+                <div class="hidden md:block">
+                    <div class="flex gap-4">
+                        <div class="px-6 py-3 bg-white rounded-2xl border border-slate-200 text-sm font-bold shadow-sm">
+                            <span class="text-green-500">●</span> Live in Studio
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <!-- Large Featured Activity -->
+                <div class="md:col-span-8 team-card group relative overflow-hidden rounded-[2rem] bg-slate-200 aspect-[16/9] md:aspect-auto">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=1200" alt="Editor working on retouching" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-8 flex flex-col justify-end">
+                        <p class="text-white font-bold text-xl mb-2">Precision Retouching</p>
+                        <p class="text-slate-200 text-sm">Focusing on high-frequency separation for perfect skin and product textures.</p>
+                    </div>
+                </div>
+
+                <!-- Vertical Activity -->
+                <div class="md:col-span-4 team-card group relative overflow-hidden rounded-[2rem] bg-slate-200 min-h-[400px]">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=800" alt="Team coordination" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent p-8 flex flex-col justify-end">
+                        <p class="text-white font-bold text-lg mb-1">Quality Control Hub</p>
+                        <p class="text-slate-200 text-xs">Our supervisors review every image batch before final delivery.</p>
+                    </div>
+                </div>
+
+                <!-- Row of smaller activities -->
+                <div class="md:col-span-4 team-card group relative overflow-hidden rounded-[2rem] bg-slate-200 aspect-square">
+                    <img src="https://images.unsplash.com/photo-1531498860502-7c67cf02f657?auto=format&fit=crop&q=80&w=800" alt="Graphics tablet editing" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-slate-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                        <p class="text-white font-semibold italic">"Hand-drawn clipping paths for complex silhouettes."</p>
+                    </div>
+                </div>
+
+                <div class="md:col-span-4 team-card group relative overflow-hidden rounded-[2rem] bg-slate-200 aspect-square">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&q=80&w=800" alt="Dual monitor setup" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-slate-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                        <p class="text-white font-semibold italic">"24/7 seamless shift rotation for global delivery."</p>
+                    </div>
+                </div>
+
+                <div class="md:col-span-4 team-card group relative overflow-hidden rounded-[2rem] bg-slate-200 aspect-square">
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&q=80&w=800" alt="Color calibrated monitor" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-slate-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                        <p class="text-white font-semibold italic">"Calibrated environments for accurate color matching."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section id="quote" class="py-24 px-6 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="bg-white text-slate-900 rounded-[3rem] p-10 md:p-20 shadow-2xl flex flex-col md:flex-row gap-16">
+                <div class="flex-1">
+                    <h2 class="text-4xl font-extrabold mb-6">Ready to start a project?</h2>
+                    <p class="text-slate-500 mb-10">Fill out the form to get a personalized quote within 2 hours. We also offer 2 free trials for new business clients.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center shrink-0">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold">Email Us</h5>
+                                <p class="text-slate-500 text-sm">hello@uplift-studio.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center shrink-0">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold">Call Center</h5>
+                                <p class="text-slate-500 text-sm">+1 (800) 555-EDIT</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-1">
+                    <form id="quoteForm" class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <input type="text" placeholder="Full Name" class="w-full p-4 bg-slate-50 rounded-xl border-none focus:ring-2 focus:ring-blue-500 outline-none">
+                            <input type="email" placeholder="Business Email" class="w-full p-4 bg-slate-50 rounded-xl border-none focus:ring-2 focus:ring-blue-500 outline-none">
+                        </div>
+                        <select class="w-full p-4 bg-slate-50 rounded-xl border-none focus:ring-2 focus:ring-blue-500 outline-none">
+                            <option>Select Primary Service</option>
+                            <option>Clipping Path</option>
+                            <option>Retouching</option>
+                            <option>Ghost Mannequin</option>
+                            <option>Other</option>
+                        </select>
+                        <textarea rows="4" placeholder="Briefly describe your requirements..." class="w-full p-4 bg-slate-50 rounded-xl border-none focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-5 rounded-xl font-bold hover:bg-blue-700 transition uppercase tracking-widest text-sm">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white py-20 px-6 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2">
+                <div class="flex items-center gap-2 mb-8">
+                    <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center">
+                        <i class="fas fa-vector-square text-slate-950"></i>
+                    </div>
+                    <span class="text-3xl font-extrabold tracking-tighter">UPLIFT</span>
+                </div>
+                <p class="text-slate-500 max-w-sm mb-8 leading-relaxed">The trusted post-production partner for the world's most demanding photography studios and retail giants.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 border border-slate-800 rounded-full flex items-center justify-center hover:border-blue-500 hover:text-blue-500 transition"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="w-10 h-10 border border-slate-800 rounded-full flex items-center justify-center hover:border-blue-500 hover:text-blue-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 border border-slate-800 rounded-full flex items-center justify-center hover:border-blue-500 hover:text-blue-500 transition"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6">Services</h4>
+                <ul class="space-y-3 text-slate-500">
+                    <li><a href="#" class="hover:text-white transition">Image Masking</a></li>
+                    <li><a href="#" class="hover:text-white transition">Drop Shadow</a></li>
+                    <li><a href="#" class="hover:text-white transition">Jewelry Retouching</a></li>
+                    <li><a href="#" class="hover:text-white transition">Real Estate Editing</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6">Company</h4>
+                <ul class="space-y-3 text-slate-500">
+                    <li><a href="#" class="hover:text-white transition">Our Story</a></li>
+                    <li><a href="#" class="hover:text-white transition">Quality Control</a></li>
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-slate-900 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-600 text-xs">
+            <p>&copy; 2024 Uplift Post-Production. Pixel perfection since 2018.</p>
+            <div class="flex gap-8">
+                <span>Terms of Service</span>
+                <span>Security</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Form Handling
+        document.getElementById('quoteForm').onsubmit = (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            
+            btn.innerText = "SENDING...";
+            btn.disabled = true;
+
+            // Simulate send
+            setTimeout(() => {
+                alert("Thank you for your request! Our team will contact you shortly with a personalized quote.");
+                btn.innerText = originalText;
+                btn.disabled = false;
+                e.target.reset();
+            }, 1500);
+        };
+    </script>
+</body>
+</html>
